@@ -1,0 +1,5 @@
+{
+  "title": "Training a Classifier",
+  "commit": "afcd669d56554c2ef46f2da92edbfaf8c54043ec",
+  "source": "https://github.com/pytorch/tutorials/blob/afcd669d56554c2ef46f2da92edbfaf8c54043ec/beginner_source/blitz/cifar10_tutorial.py"
+}
